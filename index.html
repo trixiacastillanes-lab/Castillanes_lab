@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>REDCHEEKS RESTAURANT☘️</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header><h1>REDCHEEKS RESTAURANT☘️</h1></header>
+
+    <input type="text" placeholder="Select Package: P1, P2, P3" id="txt_desserts">
+    <button onclick="OrderNow()">ORDER NOW!</button>
+
+    <h2 id="pkk"></h2>
+    <h3 id="pk1"></h3>
+    <h3 id="pk2"></h3>
+    <h3 id="pk3"></h3>
+
+    <script>
+        function OrderNow() {
+            let packageName = document.getElementById("txt_desserts").value.toUpperCase();
+
+            switch (packageName) {
+                case "P1":
+                    document.getElementById("pkk").innerText = "Dessert";
+                    document.getElementById("pk1").innerText = "MangoFloat";
+                    document.getElementById("pk2").innerText = "SALAD";
+                    document.getElementById("pk3").innerText = "CARBONARA";
+                    break;
+
+                case "P2":
+                    document.getElementById("pkk").innerText = "DRINKS";
+                    document.getElementById("pk1").innerText = "CARAMEL MACCHIATO";
+                    document.getElementById("pk2").innerText = "STRAWBERRY";
+                    document.getElementById("pk3").innerText = "COKE.FLOAT";
+                    break;
+
+                case "P3":
+                    document.getElementById("pkk").innerText = "FOODS";
+                    document.getElementById("pk1").innerText = "CHICKEN BARBEQUE";
+                    document.getElementById("pk2").innerText = "ADOBO";
+                    document.getElementById("pk3").innerText = "CHICKEN PASTIL";
+                    break;
+
+                default:
+                    document.getElementById("pkk").innerText = "INVALID PACKAGE!";
+                    document.getElementById("pk1").innerText = "";
+                    document.getElementById("pk2").innerText = "";
+                    document.getElementById("pk3").innerText = "";
+            }
+        }
+    </script>
+</body>
+</html>
